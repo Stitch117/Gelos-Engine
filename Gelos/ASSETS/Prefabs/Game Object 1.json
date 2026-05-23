@@ -1,0 +1,36 @@
+{
+  "GO": {
+    "AngularDrag":0.800000011920929,
+    "CastShadows": "1",
+    "Filter": "",
+    "HasAnimator": "0",
+    "HasAudioComponent": "0",
+    "HasInputController": "0",
+    "HasPhysics": "0",
+    "HasScripts": "0",
+    "HasSpriteRenderer": "1",
+    "IsSceneListener": "0",
+    "Name": "Game Object 1",
+    "OverlapOnly": "0",
+    "Position": {
+      "X": 0.0,
+      "Y": 0.0,
+      "Z": 0.0
+    },
+    "Rotation": {
+      "W": 1.0,
+      "X": 0.0,
+      "Y": 0.0,
+      "Z": 0.0
+    },
+    "Scale": {
+      "X": 1.0,
+      "Y": 1.0,
+      "Z": 1.0
+    },
+    "Scenery":"0", 
+    "ShadowOcclusion": 0,
+    "ShadowType": 2,
+    "SpriteFilePath": "ASSETS/smile.png"
+  }
+}

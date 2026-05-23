@@ -1,0 +1,73 @@
+{
+  "GO": {
+    "0": {
+      "FilePath": "MarioEnemy"
+    },
+    "2D": [
+      "1"
+    ],
+    "AttenuationValue": [
+      15.145228385925293
+    ],
+    "AngularDrag":0.800000011920929,
+    "CastShadows": "1",
+    "ColliderType": 1,
+    "CustomDragCoefficient": 0.6000000238418579,
+    "DragType": 2,
+    "Filter": "",
+    "FrictionCoefficient": 0.6499999761581421,
+    "HasAnimator": "0",
+    "HasAudioComponent": "1",
+    "HasCollider": "1",
+    "HasInputController": "0",
+    "HasPhysics": "1",
+    "HasSpriteRenderer": "1",
+    "IsGravity": true,
+    "IsKinematic": true,
+    "IsRotationLocked": true,
+    "IsRotationLockedXY": false,
+    "IsSceneListener": "0",
+    "Looping": [
+      "1"
+    ],
+    "Mass": 1.0,
+    "Name": "Goomba",
+    "NumberOfScripts": 1,
+    "Offset": {
+      "X": 0.0,
+      "Y": 0.0,
+      "Z": 0.0
+    },
+    "OverlapOnly": "0",
+    "PlayAtStart": [
+      "1"
+    ],
+    "Position": {
+      "X": 13.574076652526855,
+      "Y": -0.18518579006195068,
+      "Z": 0.0
+    },
+    "Rotation": {
+      "W": 1.0,
+      "X": 0.0,
+      "Y": 0.0,
+      "Z": 0.0
+    },
+    "Scale": {
+      "X": 1.0,
+      "Y": 1.0,
+      "Z": 1.0
+    },
+    "Scenery":"0", 
+    "ShadowOcclusion": 0,
+    "ShadowType": 3,
+    "SoundCount": 1,
+    "SoundPaths": [
+      "ASSETS/Sounds/GoombaWalk.mp3"
+    ],
+    "SpriteFilePath": "ASSETS/Mario Goomba.png",
+    "Volume": [
+      100.0
+    ]
+  }
+}

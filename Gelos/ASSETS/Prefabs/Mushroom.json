@@ -1,0 +1,54 @@
+{
+  "GO": {
+    "0": {
+      "FilePath": "MushroomMario"
+    },
+    "AngularDrag":0.800000011920929,
+    "CastShadows": "1",
+    "ColliderType": 1,
+    "CustomDragCoefficient": 0.6000000238418579,
+    "DragType": 2,
+    "Filter": "",
+    "FrictionCoefficient": 0.6499999761581421,
+    "HasAnimator": "0",
+    "HasAudioComponent": "0",
+    "HasCollider": "1",
+    "HasInputController": "0",
+    "HasPhysics": "1",
+    "HasSpriteRenderer": "1",
+    "IsGravity": true,
+    "IsKinematic": true,
+    "IsRotationLocked": true,
+    "IsRotationLockedXY": false,
+    "IsSceneListener": "0",
+    "Mass": 1.0,
+    "Name": "Mushroom",
+    "NumberOfScripts": 1,
+    "Offset": {
+      "X": 0.0,
+      "Y": 0.0,
+      "Z": 0.0
+    },
+    "OverlapOnly": "0",
+    "Position": {
+      "X": 0.0,
+      "Y": 0.0,
+      "Z": 0.0
+    },
+    "Rotation": {
+      "W": 1.0,
+      "X": 0.0,
+      "Y": 0.0,
+      "Z": 0.0
+    },
+    "Scale": {
+      "X": 1.0,
+      "Y": 1.0,
+      "Z": 1.0
+    },
+    "Scenery":"0", 
+    "ShadowOcclusion": 0,
+    "ShadowType": 3,
+    "SpriteFilePath": "ASSETS/Mario Mushroom.png"
+  }
+}
